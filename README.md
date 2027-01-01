@@ -5,7 +5,7 @@
 
 <p align="right"><a href="./README.vi.md">Tiếng Việt</a> &nbsp;·&nbsp; <strong>English</strong></p>
 
-I build video editors, Windows apps and APIs. I design them so people can track a long render, compare takes and recover work after a restart.
+I build AI video tools, Windows automation apps and APIs. My projects cover filmmaking, account management, Telegram publishing and email verification.
 
 [Email](mailto:tranaquyen0904@gmail.com) · [LinkedIn](https://www.linkedin.com/in/tran-a-quyen) · [Public repositories](https://github.com/QuyenTran04?tab=repositories)
 
@@ -18,22 +18,22 @@ I build video editors, Windows apps and APIs. I design them so people can track 
 
 **Muse Video Studio** · `Electron` `React` `Node.js` `FFmpeg`
 
-Plan scenes on a storyboard, compare takes and edit clips, audio and subtitles on a multitrack timeline. Export the finished film as an MP4.
+A Windows studio for making films with AI. Creators develop scripts and characters, plan scenes on a storyboard and generate images and video clips. They can compare takes, edit audio and subtitles on a multitrack timeline and export the film as an MP4.
 
 **Nexora Media** · `Next.js` `Fastify` `PostgreSQL`
 
-A Vietnamese-language web studio for turning a prompt into a clip or a multi-scene film. Creators can check the price before rendering and preview the result.
+A Vietnamese-language web studio that turns a prompt and an optional starting image into a 10-second AI clip or a multi-scene film. Users can review the estimated price, track the final charge and preview or download the video.
 
 **MuseAPI** · `Python` `FastAPI`
 
-An asynchronous video API that preserves job IDs and status across restarts. A mock driver lets me test the workflow locally with sample footage.
+A self-hosted gateway for prepaid AI video generation. Administrators issue API keys with individual credit balances. Client apps can estimate costs, submit video jobs, track progress and download results. The gateway records credit transactions and preserves job status across restarts.
 
 ## Desktop tools and data services
 
-- **RegGPT** lets users search job history in WinUI 3 and migrate JSON archives to SQLite with a rollback option.
-- **RegCapCut** tracks concurrent workers in C# and preserves completed results when a batch stops.
-- **Telegram Price Tracker** extracts prices from Vietnamese posts and filters outliers so users can compare plans in a React dashboard.
-- **Tempmail** gives recipients time-limited inbox access through revocable links on Cloudflare Workers and D1.
+- **RegGPT** is a Windows app that automates ChatGPT account registration, manages account records and checks available offers and subscription plans.
+- **RegCapCut** automates CapCut account registration and sign-in on Windows. It runs multiple registration tasks in parallel, saves results locally and can sync them to Google Sheets.
+- **Auto Post Telegram** schedules posts to selected Telegram groups and automates replies. It also collects listings, extracts prices from Vietnamese posts, filters outliers and sends price alerts.
+- **Tempmail** provides temporary inboxes and automatically extracts one-time passcodes (OTPs) from incoming email. It supports API integration and expiring, revocable inbox links via Cloudflare Workers, Email Routing and D1.
 
 *All seven projects above are in private repositories.*
 

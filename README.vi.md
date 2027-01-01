@@ -5,7 +5,7 @@
 
 <p align="right"><strong>Tiếng Việt</strong> &nbsp;·&nbsp; <a href="./README.md">English</a></p>
 
-Mình phát triển phần mềm dựng phim, ứng dụng Windows và API. Mình chú trọng cách người dùng theo dõi quá trình xuất video, so sánh các phiên bản của một cảnh và tiếp tục công việc sau khi khởi động lại máy.
+Mình phát triển công cụ làm phim bằng AI, ứng dụng tự động hóa trên Windows và API. Các dự án của mình còn hỗ trợ quản lý tài khoản, đăng bài trên Telegram và nhận mã xác thực qua email.
 
 [Email](mailto:tranaquyen0904@gmail.com) · [LinkedIn](https://www.linkedin.com/in/tran-a-quyen) · [Kho mã nguồn công khai](https://github.com/QuyenTran04?tab=repositories)
 
@@ -18,22 +18,22 @@ Mình phát triển phần mềm dựng phim, ứng dụng Windows và API. Mìn
 
 **Muse Video Studio** · `Electron` `React` `Node.js` `FFmpeg`
 
-Ứng dụng dựng phim trên Windows. Người dùng có thể lên kịch bản phân cảnh, so sánh các bản dựng, sắp xếp hình ảnh, âm thanh và phụ đề trên nhiều lớp rồi xuất phim MP4.
+Ứng dụng làm phim bằng AI trên Windows. Người dùng có thể phát triển kịch bản và nhân vật, lập bảng phân cảnh, tạo ảnh và video cho từng cảnh. Sau đó, họ có thể so sánh các phiên bản, dựng phim trên nhiều lớp, thêm âm thanh và phụ đề rồi xuất tệp MP4.
 
 **Nexora Media** · `Next.js` `Fastify` `PostgreSQL`
 
-Công cụ tạo video trên web với giao diện tiếng Việt. Từ một đoạn mô tả, người dùng có thể tạo clip ngắn hoặc phim nhiều cảnh, xem chi phí trước khi tạo và xem thử trước khi tải về.
+Studio web tiếng Việt dùng AI để tạo clip 10 giây hoặc phim nhiều cảnh từ mô tả và ảnh mở đầu tùy chọn. Người dùng có thể xem giá dự kiến, theo dõi chi phí thực tế, xem thử và tải video.
 
 **MuseAPI** · `Python` `FastAPI`
 
-API tạo video bất đồng bộ, lưu mã và trạng thái tác vụ qua mỗi lần khởi động lại. Mình dùng video mẫu để kiểm thử toàn bộ quy trình ngay trên máy.
+Cổng API tự triển khai cho dịch vụ tạo video AI trả trước. Quản trị viên cấp khóa API với số dư riêng cho từng khóa. Ứng dụng khách có thể dự toán chi phí, gửi yêu cầu tạo video, theo dõi tiến độ và tải kết quả. Hệ thống ghi lại giao dịch và giữ trạng thái tác vụ sau khi khởi động lại.
 
 ## Ứng dụng máy tính và dịch vụ dữ liệu
 
-- **RegGPT** hỗ trợ tra cứu lịch sử tác vụ trên WinUI 3, chuyển từng kho dữ liệu JSON sang SQLite và khôi phục bản cũ khi cần.
-- **RegCapCut** là ứng dụng C# theo dõi nhiều tác vụ chạy song song và giữ lại kết quả đã hoàn thành khi người dùng dừng cả đợt.
-- **Telegram Price Tracker** trích xuất giá từ bài đăng tiếng Việt, lọc giá bất thường và hiển thị các gói để so sánh trên giao diện React.
-- **Tempmail** dùng Cloudflare Workers và D1 để cấp liên kết đọc hộp thư có thời hạn. Chủ hộp thư có thể thu hồi liên kết bất cứ lúc nào.
+- **RegGPT** là ứng dụng Windows tự động hóa việc đăng ký tài khoản ChatGPT, quản lý thông tin tài khoản và kiểm tra ưu đãi cũng như gói đăng ký.
+- **RegCapCut** tự động đăng ký và đăng nhập tài khoản CapCut trên Windows. Ứng dụng chạy nhiều tác vụ đăng ký song song, lưu kết quả trên máy và hỗ trợ đồng bộ với Google Sheets.
+- **Auto Post Telegram** hỗ trợ lên lịch đăng bài vào các nhóm Telegram đã chọn và tự động trả lời tin nhắn. Hệ thống còn thu thập tin rao, trích xuất giá từ bài đăng tiếng Việt, lọc giá bất thường và gửi cảnh báo giá.
+- **Tempmail** cung cấp hộp thư tạm thời và tự động trích xuất mã xác thực một lần (OTP) từ email đến. Dịch vụ chạy trên Cloudflare Workers, Email Routing và D1, hỗ trợ tích hợp API và cấp liên kết đọc thư có thời hạn, có thể thu hồi.
 
 *Mình lưu mã nguồn của bảy dự án trên trong các kho riêng tư.*
 
