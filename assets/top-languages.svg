@@ -12,21 +12,21 @@
     <text x="20" y="35" font-size="20" font-weight="700">Top languages</text>
     <text x="20" y="57" fill="#52647f" font-size="13">Code by bytes in public, non-fork repos</text>
     <g class="bar">
-      <rect x="20.000" y="72" width="258.441" height="10" fill="#2365ce"/>
-      <rect x="278.441" y="72" width="27.188" height="10" fill="#179ba4"/>
-      <rect x="305.628" y="72" width="16.725" height="10" fill="#ff865d"/>
-      <rect x="322.353" y="72" width="5.961" height="10" fill="#7958b4"/>
-      <rect x="328.314" y="72" width="1.686" height="10" fill="#7688a0"/>
+      <rect x="20.000" y="72" width="258.115" height="10" fill="#2365ce"/>
+      <rect x="278.115" y="72" width="27.153" height="10" fill="#179ba4"/>
+      <rect x="305.268" y="72" width="17.095" height="10" fill="#ff865d"/>
+      <rect x="322.363" y="72" width="5.953" height="10" fill="#7958b4"/>
+      <rect x="328.316" y="72" width="1.684" height="10" fill="#7688a0"/>
     </g>
     <circle cx="25" cy="101" r="5" fill="#2365ce"/>
     <text x="40" y="106" font-size="14">JavaScript</text>
-    <text x="330" y="106" text-anchor="end" font-size="14" font-weight="600">83.4%</text>
+    <text x="330" y="106" text-anchor="end" font-size="14" font-weight="600">83.3%</text>
     <circle cx="25" cy="125" r="5" fill="#179ba4"/>
     <text x="40" y="130" font-size="14">CSS</text>
     <text x="330" y="130" text-anchor="end" font-size="14" font-weight="600">8.8%</text>
     <circle cx="25" cy="149" r="5" fill="#ff865d"/>
     <text x="40" y="154" font-size="14">Python</text>
-    <text x="330" y="154" text-anchor="end" font-size="14" font-weight="600">5.4%</text>
+    <text x="330" y="154" text-anchor="end" font-size="14" font-weight="600">5.5%</text>
     <circle cx="25" cy="173" r="5" fill="#7958b4"/>
     <text x="40" y="178" font-size="14">HTML</text>
     <text x="330" y="178" text-anchor="end" font-size="14" font-weight="600">1.9%</text>
