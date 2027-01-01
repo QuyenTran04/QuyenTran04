@@ -1,115 +1,47 @@
-<div align="center">
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/header.svg#still">
+  <img src="./assets/header.svg" width="100%" alt="Tran A Quyen · Full-stack developer · Video software, desktop tools and APIs" />
+</picture>
 
-<!-- Glassmorphic Header Banner -->
-<img src="./assets/header.svg" width="100%" alt="Trần A Quyền - Full-Stack Web Developer" />
+<p align="right"><a href="./README.vi.md">Tiếng Việt</a> &nbsp;·&nbsp; <strong>English</strong></p>
 
-<br/>
-<br/>
+I build video editors, Windows apps and APIs. I design them so people can track a long render, compare takes and recover work after a restart.
 
-<!-- Quick Social Links -->
-<a href="https://github.com/QuyenTran04">
-  <img src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge" alt="GitHub" />
-</a>
-<a href="https://www.linkedin.com/in/tran-a-quyen">
-  <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge" alt="LinkedIn" />
-</a>
-<a href="mailto:tranaquyen0904@gmail.com">
-  <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge" alt="Email" />
-</a>
+[Email](mailto:tranaquyen0904@gmail.com) · [LinkedIn](https://www.linkedin.com/in/tran-a-quyen) · [Public repositories](https://github.com/QuyenTran04?tab=repositories)
 
-</div>
+## Video production
 
----
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/studio.svg#still">
+  <img src="./assets/studio.svg" width="100%" alt="Three private projects for editing, generating and processing video" />
+</picture>
 
-## About Me
+**Muse Video Studio** · `Electron` `React` `Node.js` `FFmpeg`
 
-I am **Trần A Quyền**, an Information Technology student and a full-stack web developer focused on building practical, maintainable applications. I enjoy turning product requirements into clear user flows, reliable APIs, and interfaces that are simple to use.
+Plan scenes on a storyboard, compare takes and edit clips, audio and subtitles on a multitrack timeline. Export the finished film as an MP4.
 
-My current work centers on JavaScript-based web development, especially React on the client side and Node.js/Express on the server side. I am also strengthening my foundation in Java, database design, REST APIs, authentication, system design, and workflow automation.
+**Nexora Media** · `Next.js` `Fastify` `PostgreSQL`
 
-### Profile Highlights
-* **Major:** Information Technology
-* **Focus:** Full-Stack Web Development (React / Node.js)
-* **Core Strengths:**
-  * Developing secure and efficient **REST APIs**
-  * Building scalable **Client-Server Architecture**
-  * Designing structured **Database-backed applications**
-  * Writing **clean, self-documenting code**
-* **Currently Exploring & Learning:**
-  * Advanced React structure & state management
-  * Enterprise Node.js backend architecture
-  * Workflow automation & integrations with **n8n**
-  * System design & software architecture fundamentals
+A Vietnamese-language web studio for turning a prompt into a clip or a multi-scene film. Creators can check the price before rendering and preview the result.
 
----
+**MuseAPI** · `Python` `FastAPI`
 
-## Featured Projects
+An asynchronous video API that preserves job IDs and status across restarts. A mock driver lets me test the workflow locally with sample footage.
 
-We design systems with microservice mindset and clean client-server boundaries. Click on the cards below to explore the repositories:
+## Desktop tools and data services
 
-<div align="center">
+- **RegGPT** lets users search job history in WinUI 3 and migrate JSON archives to SQLite with a rollback option.
+- **RegCapCut** tracks concurrent workers in C# and preserves completed results when a batch stops.
+- **Telegram Price Tracker** extracts prices from Vietnamese posts and filters outliers so users can compare plans in a React dashboard.
+- **Tempmail** gives recipients time-limited inbox access through revocable links on Cloudflare Workers and D1.
 
-<table border="0" cellpadding="0" cellspacing="0">
-  <tr>
-    <td width="380" align="center" valign="top" style="border: none;">
-      <a href="https://github.com/QuyenTran04/Client">
-        <img src="./assets/project_lms.svg" width="380" alt="LMS Client-Server" />
-      </a>
-    </td>
-    <td width="380" align="center" valign="top" style="border: none;">
-      <a href="https://github.com/NguyenSonnt04/job-management-system">
-        <img src="./assets/project_job.svg" width="380" alt="Job Management System" />
-      </a>
-    </td>
-  </tr>
-</table>
+*All seven projects above are in private repositories.*
 
-</div>
+## Public projects and activity
 
----
+[LMS client](https://github.com/QuyenTran04/Client) · [LMS server](https://github.com/QuyenTran04/LMS-Server) · [Job management system](https://github.com/NguyenSonnt04/job-management-system)
 
-## Technical Skills
-
-<div align="center">
-  <img src="./assets/skills.svg" width="100%" alt="Technical Skills Board" />
-</div>
-
----
-
-## GitHub Metrics
-
-<div align="center">
-
-<table border="0" cellpadding="0" cellspacing="0">
-  <tr>
-    <td valign="top" style="border: none;">
-      <img src="https://github-readme-stats.vercel.app/api?username=QuyenTran04&show_icons=false&title_color=00f0ff&text_color=94a3b8&bg_color=050a12&hide_border=true&border_radius=12&count_private=true&include_all_commits=true" height="165" alt="GitHub stats" />
-    </td>
-    <td valign="top" style="border: none;">
-      <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=QuyenTran04&layout=compact&title_color=00f0ff&text_color=94a3b8&bg_color=050a12&hide_border=true&border_radius=12" height="165" alt="Top languages" />
-    </td>
-  </tr>
-</table>
-
-<br/>
-
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=QuyenTran04&theme=tokyonight&hide_border=true&border_radius=12" width="70%" alt="GitHub streak" />
-
-<br/>
-<br/>
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=QuyenTran04&theme=react-dark&hide_border=true&radius=12" width="100%" alt="Contribution Graph" />
-
-</div>
-
----
-
-<div align="center">
-
-### Let's Build Something Useful
-
-I am open to internships, collaboration, and projects where I can contribute, learn, and grow as a software developer.
-
-[Connect on LinkedIn](https://www.linkedin.com/in/tran-a-quyen) · [Send Email](mailto:tranaquyen0904@gmail.com)
-
-</div>
+<p align="center">
+  <a href="https://github.com/QuyenTran04?tab=repositories"><img src="./assets/github-stats.svg" width="350" alt="Public repositories, stars and followers" /></a>
+  <a href="https://github.com/QuyenTran04?tab=repositories"><picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/top-languages.svg#still"><img src="./assets/top-languages.svg" width="350" alt="Languages by source-code bytes in public, non-fork repositories" /></picture></a>
+</p>

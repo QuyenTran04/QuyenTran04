@@ -1,0 +1,121 @@
+<svg id="still" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="960" height="222" viewBox="0 0 960 222" role="img" aria-labelledby="title desc">
+  <title id="title">Muse Video Studio · Nexora Media · MuseAPI</title>
+  <desc id="desc">Three frames of a coastal film show a train on an editing timeline, a seaside preview and video jobs progressing through a queue.</desc>
+  <style>
+    @keyframes rail { from { transform:translateX(326px) } to { transform:translateX(-206px) } }
+    @keyframes cursor { from { transform:translateX(29px) } to { transform:translateX(291px) } }
+    @keyframes breeze { to { transform:translate(31px,1px) } }
+    @keyframes pulse { 50% { opacity:.18 } }
+    @keyframes transmit { to { stroke-dashoffset:-104 } }
+    @keyframes completed { 0%, 75%, 100% {opacity:0} 79%, 96% {opacity:1} }
+    @keyframes pending { 0%, 74%, 100% {opacity:1} 77%, 97% {opacity:0} }
+    @keyframes progress { from {stroke-dashoffset:100} to {stroke-dashoffset:0} }
+    @keyframes drift { 50% {transform:translateX(16px)} }
+    @keyframes float { 50% {transform:translateY(-2px)} }
+    @keyframes rotate { to { transform:rotate(360deg) } }
+    @media (prefers-reduced-motion:no-preference) {
+      .done { animation:completed 12s linear -5.5s infinite }
+      .progress { animation:progress 12s linear -5.5s infinite }
+      .clouds { animation:drift 12s ease-in-out infinite }
+      .hull { animation:float 3s ease-in-out infinite }
+      .rail { animation:rail 12s linear -5.5s infinite }
+      .cursor { animation:cursor 12s linear -5.5s infinite }
+      .boat { animation:breeze 6s ease-in-out infinite alternate }
+      .light { animation:pulse 3s ease-in-out infinite }
+      .packet { animation:transmit 3s linear infinite }
+      .busy { animation:rotate 2s linear infinite, pending 12s linear -5.5s infinite }
+    }
+    #still:target * { animation:none }
+  </style>
+  <defs>
+    <linearGradient id="sky" x2="0" y2="1">
+      <stop stop-color="#aedffe"/><stop offset=".64" stop-color="#fff8ea"/>
+    </linearGradient>
+    <pattern id="perforation" width="20" height="12" patternUnits="userSpaceOnUse">
+      <rect x="5" y="4" width="10" height="5" rx="1.8" fill="#fff"/>
+    </pattern>
+    <clipPath id="apertures">
+      <rect x="10" y="16" width="300" height="132" rx="6"/>
+      <rect x="330" y="16" width="300" height="132" rx="6"/>
+      <rect x="650" y="16" width="300" height="132" rx="6"/>
+    </clipPath>
+    <clipPath id="editor"><rect x="10" y="16" width="300" height="132"/></clipPath>
+    <g id="car">
+      <rect width="70" height="17" rx="3" fill="#fffdf7" stroke="#123f67" stroke-width="1.2"/>
+      <path d="M0 12h70v4H0z" fill="#2365c7"/>
+      <path d="M4 4h9v6H4zm13 0h9v6h-9zm13 0h9v6h-9zm13 0h9v6h-9zm13 0h9v6h-9z" fill="#1c4268"/>
+    </g>
+    <path id="links" d="M733 81H761Q773 81 773 69V58Q773 47 786 47H867M733 81H867M733 81H761Q773 81 773 93V104Q773 115 786 115H867"/>
+  </defs>
+  <rect x="1" y="1" width="958" height="220" rx="14" fill="white" stroke="#d4e4f0" stroke-width="2"/>
+  <rect x="1" y="1" width="958" height="163" rx="13" fill="#173e63"/>
+  <path d="M20 1H940V13H20Z" fill="url(#perforation)"/>
+  <path transform="translate(0 150)" d="M20 1H940V13H20Z" fill="url(#perforation)"/>
+  <g clip-path="url(#apertures)">
+    <rect y="16" width="960" height="132" fill="url(#sky)"/>
+    <circle cx="557" cy="56" r="25" fill="#ff885b"/>
+    <g class="clouds" fill="#fff" opacity=".94">
+      <path d="M-8 41Q10 34 26 36Q35 23 47 30Q63 15 79 35L115 41ZM194 53H264L244 48H211ZM335 48Q352 39 372 42Q380 30 392 36Q403 20 419 36L447 48ZM527 62H609L569 58H547Z"/>
+      <path d="M705 52H874L832 47Q805 25 787 42Q762 32 746 48Z"/>
+    </g>
+    <path d="M0 62 48 48 93 66 138 33 168 50 183 47 238 74 311 48 393 87 433 75 464 91 522 97 607 67 656 96 708 69 772 103 853 83 922 60 960 72V123H0Z" fill="#91bdda"/>
+    <path d="M0 56 79 80 105 69 146 83 202 58 264 87 317 69 363 81 418 99 446 97 528 110 597 82 637 89 680 77 758 106 902 95 960 66V124H0Z" fill="#427fa7"/>
+    <path d="M0 105H960V148H0Z" fill="#63bedf"/>
+    <path d="M0 120Q125 114 276 121T531 127T766 121T960 125V148H0Z" fill="#3193c0"/>
+    <g class="light" stroke="#f1ffff" stroke-width="2" stroke-linecap="round">
+      <path d="M348 114h27m11 0h43m98-3h58m-47 6h31m-23 6h14m-97 16h37m80-6h23m45-17h32m140 17h47"/>
+    </g>
+    <g clip-path="url(#editor)">
+      <g transform="translate(0 69)">
+        <g class="rail" transform="translate(82 0)">
+          <use xlink:href="#car"/><use xlink:href="#car" x="73"/><use xlink:href="#car" x="146"/>
+          <path d="M0 1H-6L-15 13V17H0Z" fill="#fffef4" stroke="#173e63"/>
+          <path d="M-5 4H0V11H-10Z" fill="#173e63"/>
+        </g>
+      </g>
+      <path d="M0 87H320V94H0Z" fill="#193951"/>
+      <path d="M26 92V109M90 92V109M154 92V109M218 92V109M282 92V109" stroke="#204463" stroke-width="8"/>
+      <path d="M0 105H320V149H0Z" fill="#f4f9ff"/>
+      <path d="M23 112H298" stroke="#6c94c4" stroke-width="4" stroke-dasharray="1.6 7"/>
+      <rect x="23" y="118" width="52" height="12" rx="3" fill="#91befe"/>
+      <rect x="79" y="118" width="99" height="12" rx="3" fill="#2965c1"/>
+      <rect x="182" y="118" width="68" height="12" rx="3" fill="#60bdcc"/>
+      <rect x="254" y="118" width="43" height="12" rx="3" fill="#91befe"/>
+      <path d="M34 137h86m6 0h131" stroke="#81b4e3" stroke-width="5" stroke-linecap="round"/>
+      <g class="cursor" transform="translate(149 0)">
+        <path d="M-5 107H5v6l-5 5-5-5Z" fill="#ff653e"/><path d="M0 116v28" stroke="#ff653e" stroke-width="2.5"/>
+      </g>
+    </g>
+    <path d="M343 29H359M343 29V43M617 29H601M617 29V43M343 135H359M343 135V121M617 135H601M617 135V121" stroke="#fff" stroke-width="2.5"/>
+    <path d="M455 45q6-1 9 4 2-6 8-7m13-7q4 0 7 4 1-5 6-6" fill="none" stroke="#1b496b" stroke-width="2" stroke-linecap="round"/>
+    <g class="boat">
+      <path d="M351 126h18m-10 3h24" stroke="#d7f9ff" stroke-width="1.8"/>
+      <g class="hull">
+      <path d="M371 121h33l-6 5H377Z" fill="#163d60"/>
+      <path d="M388 94v24H373zm3 6 10 18H391Z" fill="white"/>
+      </g>
+    </g>
+    <circle cx="480" cy="82" r="30" fill="none" stroke="#fff" stroke-opacity=".58" stroke-width="3"/>
+    <circle class="progress" cx="480" cy="82" r="30" pathLength="100" fill="none" stroke="#ff734c" stroke-linecap="round" stroke-dasharray="100 100" stroke-dashoffset="54" stroke-width="3.5" transform="rotate(-90 480 82)"/>
+    <circle cx="480" cy="82" r="25" fill="#fff" opacity=".94"/>
+    <path d="M474 70V94L493 82Z" fill="#1756a8"/>
+    <path d="M648 16H951V148H648Z" fill="#f5fbff" opacity=".74"/>
+    <g fill="none" stroke-width="3.5" stroke-linecap="round">
+      <use xlink:href="#links" stroke="#a7c7df"/>
+      <use xlink:href="#links" class="packet" stroke="#1966c1" stroke-dasharray="12 40"/>
+    </g>
+    <rect x="690" y="57" width="48" height="48" rx="12" fill="#174d89"/>
+    <path d="m706 74-8 7 8 7m16-14 8 7-8 7m-5-17-6 20" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+    <g fill="white" stroke="#70a4d3" stroke-width="1.8">
+      <circle cx="881" cy="47" r="14"/><circle cx="881" cy="81" r="14"/><circle cx="881" cy="115" r="14"/>
+    </g>
+    <path d="m875 47 4 4 8-9m-12 73 4 4 8-9" fill="none" stroke="#088481" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+    <path class="done" d="m875 81 4 4 8-9" opacity="0" stroke="#088481" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+    <g transform="translate(881 81)"><circle class="busy" r="8" fill="none" stroke="#fe7046" stroke-width="3" stroke-dasharray="35 16" stroke-linecap="round"/></g>
+  </g>
+  <g font-family="'Segoe UI',Arial,sans-serif" font-size="25" font-weight="650" fill="#102f50" text-anchor="middle">
+    <text x="160" y="201">Muse Video Studio</text>
+    <text x="480" y="201">Nexora Media</text>
+    <text x="800" y="201">MuseAPI</text>
+  </g>
+</svg>

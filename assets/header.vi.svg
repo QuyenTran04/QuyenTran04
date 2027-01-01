@@ -1,0 +1,172 @@
+<svg id="still" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1000 310" width="1000" height="310" role="img" aria-labelledby="title desc">
+  <title id="title">Tran A Quyen · Lập trình viên full-stack</title>
+  <desc id="desc">A coastal train passes a lighthouse as clouds, birds and a sailboat drift across a film frame. An editing timeline runs below.</desc>
+  <style>
+    @keyframes train { from { transform:translateX(1020px) } to { transform:translateX(135px) } }
+    @keyframes drift { to { transform:translateX(36px) } }
+    @keyframes sail { to { transform:translate(63px,-2px) } }
+    @keyframes beam {
+      0%, 18% { opacity:0; transform:rotate(14deg) }
+      46% { opacity:.78 }
+      75%, 100% { opacity:0; transform:rotate(-16deg) }
+    }
+    @keyframes rock { 50% { transform:translateY(1.6px) rotate(2deg) } }
+    @keyframes shine { 0%, 65%, 100% {opacity:0} 76% {opacity:.85} }
+    @keyframes flap { 50% {transform:scaleY(.48)} }
+    @keyframes wash { from { transform:scaleX(0) } to { transform:scaleX(1) } }
+    @keyframes foam { to { stroke-dashoffset:-80 } }
+    @keyframes light { 50% { opacity:.25 } }
+    @keyframes play { from { transform:translateX(52px) } to { transform:translateX(949px) } }
+    @keyframes fly { 50% { transform:translate(23px,-9px) } }
+    @media (prefers-reduced-motion:no-preference) {
+      .beam { transform-origin:0 -8px; animation:beam 6s ease-in-out infinite }
+      .rock { transform-origin:716px 181px; animation:rock 3s ease-in-out infinite }
+      .flare { animation:shine 6s ease-in-out -1.8s infinite }
+      .wings { transform-box:fill-box; transform-origin:center; animation:flap 2s ease-in-out infinite }
+      .wash { transform-origin:52px 0; animation:wash 12s linear -5.5s infinite }
+      .foam { animation:foam 12s linear infinite }
+      .train { animation:train 12s linear -5.5s infinite }
+      .cloud { animation:drift 6s ease-in-out infinite alternate }
+      .boat { animation:sail 6s ease-in-out infinite alternate }
+      .glint { animation:light 3s ease-in-out infinite }
+      .birds { animation:fly 6s ease-in-out infinite }
+      .head { animation:play 12s linear -5.5s infinite }
+    }
+    @media (prefers-reduced-motion:reduce) { .wash { transform-origin:52px 0; transform:scaleX(.458) } }
+    #still:target * { animation:none }
+    #still:target .wash { transform-origin:52px 0; transform:scaleX(.458) }
+  </style>
+  <defs>
+    <clipPath id="frame"><rect x="1" y="1" width="998" height="308" rx="19"/></clipPath>
+    <linearGradient id="sky" x2="0" y2="1">
+      <stop stop-color="#63b6f6"/><stop offset=".7" stop-color="#daf1ff"/><stop offset="1" stop-color="#fff1ce"/>
+    </linearGradient>
+    <clipPath id="coast">
+      <path d="M488 246Q532 219 539 158C546 96 495 65 538 0H1000V246Z"/>
+    </clipPath>
+    <linearGradient id="sea" x2="0" y2="1">
+      <stop stop-color="#79daeb"/><stop offset=".53" stop-color="#369ccf"/><stop offset="1" stop-color="#236aab"/>
+    </linearGradient>
+    <linearGradient id="sun" x2="0" y2="1">
+      <stop stop-color="#ff7955"/><stop offset="1" stop-color="#ffbd78"/>
+    </linearGradient>
+    <linearGradient id="beam">
+      <stop stop-color="#fff7c4" stop-opacity="0"/><stop offset="1" stop-color="#fff7c4"/>
+    </linearGradient>
+    <g id="pine">
+      <path d="M0-32-7-18H-4L-10-9H-6L-13 0H13L6-9H10L4-18H7Z"/>
+    </g>
+    <g id="house">
+      <path d="M0 0h15v10H0z" fill="#fff8df"/><path d="M-2 0 2-4H13L17 0Z" fill="#e86e4e"/>
+      <path d="M3 3h3v4H3zm6 0h3v7H9z" fill="#356084"/>
+    </g>
+    <pattern id="ticks" width="20" height="10" patternUnits="userSpaceOnUse">
+      <path d="M0 0v8M10 0v4" stroke="#95b2d6" stroke-width="2"/>
+    </pattern>
+    <pattern id="bridge" width="65" height="28" patternUnits="userSpaceOnUse">
+      <path d="M0 28V0H65v28h-8V15Q33 -2 8 15v13" fill="#173e62"/>
+    </pattern>
+    <g id="car">
+      <path d="M18 0v-3h23v3m30 0v-3h24v3" fill="#51789a"/>
+      <rect width="114" height="26" rx="3" fill="#fffdf2" stroke="#14385e" stroke-width="1.4"/>
+      <path d="M0 18h114v6H0z" fill="#1563b8"/>
+      <path d="M0 18h114" stroke="#fc8257" stroke-width="1.7"/>
+      <path d="M5 5h13v11H5zm18 0h14v11H23zm17 0h14v11H40zm19 0h14v11H59zm17 0h14v11H76zm19 0h14v11H95z" fill="#173e66"/>
+      <path d="M7 5h7l-6 11H5zm19 0h7l-6 11h-4zm17 0h7l-6 11h-4zm19 0h7l-6 11h-4zm17 0h7l-6 11h-4zm19 0h7l-6 11h-4z" fill="#42799e"/>
+      <path d="M20 4v21M93 4v21" stroke="#577ba2" stroke-width=".9"/>
+      <path d="M8 27h18m62 0h18" stroke="#162e48" stroke-width="4"/>
+    </g>
+  </defs>
+  <g clip-path="url(#frame)">
+    <rect width="1000" height="310" fill="white"/>
+    <g clip-path="url(#coast)">
+    <rect x="400" width="600" height="172" fill="url(#sky)"/>
+    <circle cx="800" cy="89" r="53" fill="#fff5de" opacity=".3"/>
+    <circle cx="800" cy="89" r="47" fill="url(#sun)"/>
+    <g fill="white" class="cloud">
+      <path d="M537 64h151q-1-12-22-10-6-18-26-12-27-36-55 4-20-3-24 10-16-1-24 8"/>
+      <path d="M862 44h182V0h-54q-20 3-26 22-21-7-32 8-12-7-27 7z"/>
+      <path d="M699 87h102l-34-4h-54zm139-20h92l-30-4h-35z"/>
+    </g>
+    <path d="M500 156 563 126 585 122 612 108 650 79 670 79 683 93 719 117 742 126 798 152 886 117 934 139 1000 100V165H500Z" fill="#779dd0"/>
+    <path d="M661 80 649 102 628 119 626 126 609 139 610 130 590 144 568 143 620 106 650 79Z" fill="#a6cae7"/>
+    <path d="M610 109 650 79H670L683 93 712 113 682 102 691 114 665 98 667 106 658 99 639 116 644 103 629 111 634 104Z" fill="#fffdf4"/>
+    <path d="M533 143 587 133 603 137 639 127 665 133 695 124 746 143 757 142 797 155 864 132 901 135 970 110 1000 119V164H507Z" fill="#548ab8"/>
+    <path d="M512 112 560 116 576 130 609 136 653 151 680 151 713 162H500Z" fill="#277790"/>
+    <g transform="translate(557 141)">
+      <use xlink:href="#house"/><use xlink:href="#house" x="19" y="3"/><use xlink:href="#house" x="37" y="1"/>
+      <use xlink:href="#house" x="58" y="6"/><use xlink:href="#house" x="79" y="10"/>
+    </g>
+    <path d="M500 146 560 149 583 155 632 153 685 161H500Z" fill="#144f73"/>
+    <path d="M400 160h600v86H400z" fill="url(#sea)"/>
+    <path d="M400 161h600m-314 8h32m64 0h49m-44 7h26m-19 6h18m-240 6h79m206 3h40" stroke="#e5fcff" stroke-width="2.2" class="glint"/>
+    <path d="M763 164h70m-57 9h42m-28 6h18" stroke="#ffddb3" stroke-width="2"/>
+    <path class="foam" d="M531 172h169m-57 7h120m62 5h183M524 232h498" stroke="#b9effc" stroke-width="1.6" stroke-dasharray="25 18 9 28"/>
+    <g class="boat">
+      <path d="M669 186h30m-17 3h31m10-2h10" stroke="#cff7ff" stroke-linecap="round" stroke-width="1.7"/>
+      <g class="rock">
+      <path d="M698 180h35l-7 6h-20z" fill="#244367"/>
+      <path d="M716 151v26h-15zm3 7 11 19h-11z" fill="#fff"/>
+      </g>
+    </g>
+    <path d="M834 169 871 143l23-3 29-23 20 3 57-33v94z" fill="#236780"/>
+    <path d="m850 162 53-12 14-14 27 3 56-24v69z" fill="#174764"/>
+    <g fill="#165576">
+      <use xlink:href="#pine" x="956" y="121"/><use xlink:href="#pine" x="972" y="117"/><use xlink:href="#pine" x="990" y="106"/>
+    </g>
+    <path d="M836 168 868 148 901 143 922 132 969 128 1000 117V139L956 144 896 157Z" fill="#318d8f"/>
+    <g transform="translate(917 81)">
+      <circle class="flare" cy="-8" r="10" fill="#fffcc0" opacity="0"/>
+      <path class="beam" d="M-3-10-148-36V8L-3-5Z" fill="url(#beam)" opacity="0"/>
+      <path d="M-7 0H7l6 50h-26z" fill="#fff9ea"/>
+      <path d="M-8 11H8l2 13h-20zM-7-14H7V0H-7z" fill="#fa7048"/>
+      <path d="M-12-14 0-23 12-14zM-12-3h24v4h-24z" fill="#163451"/>
+      <path d="M3 1H7l6 49H4z" fill="#713d4e" opacity=".17"/>
+      <path d="M-2 50V40h5v10M-2 5V2h4v3" fill="#254d72"/>
+      <rect x="-4" y="-12" width="8" height="8" fill="#fff8bd" class="glint"/>
+    </g>
+    <g class="birds"><path class="wings" d="M689 46q6-2 11 4 3-8 11-8m9-14q5-1 9 4 2-5 8-6m-18 36q5-1 8 3 2-6 8-6" fill="none" stroke="#163e64" stroke-linecap="round" stroke-width="2.1"/></g>
+    <g transform="translate(0 184)">
+      <g class="train" transform="translate(617 0)">
+        <use xlink:href="#car"/><use xlink:href="#car" x="117"/><use xlink:href="#car" x="234"/>
+        <path d="M0 2h-6l-10 16v7H0z" fill="#fffdf5" stroke="#174171"/>
+        <path d="M-5 6h5v11h-12z" fill="#174171"/>
+        <path d="M-14 19H0" stroke="#f37349" stroke-width="1.5"/>
+        <circle cx="-13" cy="22" r="2" fill="#ffda84"/>
+        <path d="M115 21h2m115 0h2" stroke="#193954" stroke-width="4"/>
+      </g>
+    </g>
+    <path d="M400 213h600v12H400z" fill="#153555"/>
+    <path d="M400 224h600v22H400z" fill="url(#bridge)"/>
+    <path d="M492 214h508" stroke="#4281b0" stroke-width="2"/>
+    <g fill="#123955">
+      <use xlink:href="#pine" transform="translate(544 234) scale(1.8)"/>
+      <use xlink:href="#pine" transform="translate(566 236) scale(1.1)"/>
+      <use xlink:href="#pine" transform="translate(585 240) scale(.85)"/>
+      <use xlink:href="#pine" transform="translate(993 233) scale(2)"/>
+      <use xlink:href="#pine" transform="translate(971 236) scale(1.3)"/>
+      <path d="M480 221 537 220 617 246H480ZM938 246 1000 215V246Z"/>
+    </g>
+    </g>
+    <g font-family="'Segoe UI',Arial,sans-serif">
+      <path d="M45 45h32" stroke="#fa754d" stroke-width="4"/>
+      <text x="91" y="51" fill="#1455c4" font-weight="700" font-size="17" letter-spacing="3">LẬP TRÌNH VIÊN FULL-STACK</text>
+      <text x="40" y="144" font-family="'Segoe UI',Arial,sans-serif" font-weight="bold" font-size="72" letter-spacing="-3" fill="#102c50">Tran A Quyen</text>
+      <text x="46" y="194" font-size="24" fill="#365979">Dựng phim · Ứng dụng Windows · API</text>
+    </g>
+    <rect x="46" y="250" width="908" height="9" fill="url(#ticks)"/>
+    <g fill="#d6e8ff">
+      <rect x="46" y="264" width="177" height="15" rx="4"/>
+      <rect x="227" y="264" width="259" height="15" rx="4" fill="#3774e6"/>
+      <rect x="490" y="264" width="132" height="15" rx="4"/>
+      <rect x="626" y="264" width="210" height="15" rx="4" fill="#8cb8ff"/>
+      <rect x="840" y="264" width="114" height="15" rx="4"/>
+    </g>
+    <path d="M52 288H949" stroke="#dfebf8" stroke-width="3" stroke-linecap="round"/>
+    <path class="wash" d="M52 288H949" stroke="#ff7955" stroke-width="3" stroke-linecap="round"/>
+    <g transform="translate(463 0)" class="head" fill="#ef502c">
+      <path d="M-6 246H6v7l-6 6-6-6z"/><path d="M0 253v35" stroke="#ef502c" stroke-width="2.5"/>
+    </g>
+  </g>
+  <rect x="1" y="1" width="998" height="308" rx="19" fill="none" stroke="#dbe6f4" stroke-width="2"/>
+</svg>
